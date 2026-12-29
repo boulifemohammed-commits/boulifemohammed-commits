@@ -1,0 +1,82 @@
+{
+ "size": 1024,
+ "maps": [
+  "albedo",
+  "normal",
+  "rough"
+ ],
+ "regions": {
+  "verdania": [
+   "house_wall",
+   "house_roof",
+   "house_wood",
+   "temple_wall",
+   "temple_floor",
+   "palace_wall",
+   "palace_floor",
+   "palace_trim",
+   "city_paving",
+   "city_rampart"
+  ],
+  "frostheim": [
+   "house_wall",
+   "house_roof",
+   "house_wood",
+   "temple_wall",
+   "temple_floor",
+   "palace_wall",
+   "palace_floor",
+   "palace_trim",
+   "city_paving",
+   "city_rampart"
+  ],
+  "solhara": [
+   "house_wall",
+   "house_roof",
+   "house_wood",
+   "temple_wall",
+   "temple_floor",
+   "palace_wall",
+   "palace_floor",
+   "palace_trim",
+   "city_paving",
+   "city_rampart"
+  ],
+  "ignivar": [
+   "house_wall",
+   "house_roof",
+   "house_wood",
+   "temple_wall",
+   "temple_floor",
+   "palace_wall",
+   "palace_floor",
+   "palace_trim",
+   "city_paving",
+   "city_rampart"
+  ],
+  "sylvaris": [
+   "house_wall",
+   "house_roof",
+   "house_wood",
+   "temple_wall",
+   "temple_floor",
+   "palace_wall",
+   "palace_floor",
+   "palace_trim",
+   "city_paving",
+   "city_rampart"
+  ],
+  "aetherion": [
+   "house_wall",
+   "house_roof",
+   "house_wood",
+   "temple_wall",
+   "temple_floor",
+   "palace_wall",
+   "palace_floor",
+   "palace_trim",
+   "city_paving",
+   "city_rampart"
+  ]
+ }
+}
